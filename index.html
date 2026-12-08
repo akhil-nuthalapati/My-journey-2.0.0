@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:"
+    />
+    <title>My Journey</title>
+  </head>
+  <body><div id="curtain" aria-hidden="true"><i></i><i></i></div>
+    <aside>
+      <h2 class="brand"><img src="./journey.png" alt="" />My Journey</h2>
+      <div class="sub">PERSONAL WORKSPACE</div>
+      <nav aria-label="Main destinations"></nav><div class="rail-tools"><button data-act="tutor">Ask My Journey</button><button data-act="nav" data-arg="Study tools">Study tools</button><button data-act="nav" data-arg="Notes" title="Notes">Notes</button><button data-act="nav" data-arg="Settings" title="Settings">Settings</button></div><button id="open-guide" type="button">Workspace guide</button>
+      <small>● &nbsp; Local workspace</small>
+    </aside>
+    <main>
+      <header>
+        <button id="back" aria-label="Back">←</button
+        ><button id="forward" aria-label="Forward">→</button
+        ><span id="crumb"></span
+        ><input
+          id="search"
+          aria-label="Search tasks"
+          placeholder="Search tasks…"
+        />
+      <button data-act="nav" data-arg="Web Research" title="Web Research" aria-label="Web Research">Research</button><select id="subject-picker" aria-label="Select study subject"></select></header>
+      <article>
+        <div class="loader" role="status">Opening your workspace…</div>
+      </article>
+    </main>
+    <dialog>
+      <form method="dialog">
+        <h2>Edit study task</h2>
+        <label>Task<input name="title" required maxlength="220" /></label
+        ><label>Subject<input name="track" required list="tracks" /></label
+        ><datalist id="tracks"></datalist
+        ><label>Date<input name="date" type="date" required /></label
+        ><label
+          >Minutes<input name="min" type="number" min="1" max="1440" required
+        /></label>
+        <div class="row">
+          <button value="cancel" formnovalidate>Cancel</button
+          ><button class="primary" value="save">Save task</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="course-dialog">
+      <form id="course">
+        <h2>Attach course problem</h2>
+        <label>Problem title<input name="name" required /></label
+        ><label
+          >Course problem URL<input
+            name="url"
+            type="url"
+            pattern="https://.+"
+            required
+            placeholder="https://" /></label
+        ><label>Full statement and constraints for local solving<textarea name="statement"></textarea></label><button type="button" id="cancel-course">Cancel</button>
+        <button class="primary">Save link</button>
+      </form>
+    </dialog>
+    <script type="module" src="/src/renderer/app.js"></script>
+  </body>
+</html>

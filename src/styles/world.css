@@ -1,0 +1,62 @@
+body[data-world]{--light:white;--text:color-mix(in srgb,var(--ink) 32%,#171b1a);--panel:color-mix(in srgb,var(--base) 30%,var(--light));--paper:color-mix(in srgb,var(--base) 61%,var(--light));--rail:var(--base);--line:color-mix(in srgb,var(--ink) 38%,var(--panel));background:var(--paper);color:var(--text);accent-color:var(--ink)}
+body[data-dark=yes]{--light:#101219;--text:#f0f0f2;color-scheme:dark}
+aside,header,.panel,dialog,.track-head,details,.task,.problem{border-color:var(--line)}
+aside,.banner,.track-head,.chosen,details[open],.study-track details[open],.problem:has(input:checked){background:var(--rail);color:var(--text)}
+header,button,input,textarea,select,dialog,.panel{background:var(--panel);color:var(--text);border-color:var(--line)}
+nav button{background:transparent}
+body h1,body h2,body h3,.clock,.track-head h2,.track-head small,.track-mark,.study-track summary,.sub,small,.muted,.done strong{color:var(--ink)}
+nav .active,button.primary,.track-tabs .chosen,.chosen{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+button:hover{background:var(--rail);color:var(--text)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink)}
+progress{accent-color:var(--ink)}.bar i{background:var(--ink)}.loader:before{border-color:var(--line);border-top-color:var(--ink)}
+aside{overflow-y:auto}.ambient{margin-top:auto;color:var(--ink);flex-shrink:0}.ambient + small{margin-top:14px}.ambient span{font-size:12px;font-weight:600}.stage{height:80px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}.actor{position:absolute;width:36px;left:10%;top:20%;fill:currentColor;animation:var(--move,sway) 8s ease-in-out infinite}.a1{left:46%;top:38%;width:24px;animation-delay:-3s}.a2{left:70%;width:21px;animation-delay:-5s}.ambient[data-move=peek] .a1,.ambient[data-move=peek] .a2{display:none}.ambient[data-move=peek] .a0{left:60%;top:auto;bottom:-2px;width:44px}
+.bubbles{position:absolute;left:62%;color:var(--ink);animation:rise 4s ease-in-out infinite}
+@media(max-height:720px){.stage{height:43px}}
+@keyframes peek{0%,50%,100%{transform:translateY(105%)}59%,71%{transform:translateY(4%) rotate(-7deg)}80%{transform:translateY(15%) rotate(7deg)}}
+@keyframes drift{from{transform:translateX(-120px)}to{transform:translateX(180px)}}
+@keyframes swim{0%,100%{transform:translate(-20px,3px)}48%{transform:translate(65px,-8px)}51%{transform:translate(65px,-8px) scaleX(-1)}98%{transform:translate(-20px,3px) scaleX(-1)}}
+@keyframes fall{from{transform:translate(-15px,-60px) rotate(-45deg)}to{transform:translate(29px,83px) rotate(125deg)}}
+@keyframes rise{0%{opacity:0;transform:translateY(30px)}30%{opacity:.8}100%{opacity:0;transform:translate(6px,-25px) scale(1.2)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes sway{50%{transform:rotate(12deg)}}
+@keyframes tilt{50%{transform:rotate(-18deg) scale(.9)}}@keyframes balance{50%{transform:rotate(8deg)}}
+@keyframes slide{50%{transform:translateX(28px)}}@keyframes bob{50%{transform:translateY(7px) rotate(5deg)}}
+@keyframes orbit{50%{transform:translate(15px,-9px) rotate(25deg)}}@keyframes glide{50%{transform:translate(27px,-10px) rotate(-8deg)}}
+@keyframes pulse{50%{opacity:.45;transform:scale(.88)}}@keyframes scan{50%{transform:scaleX(.6)}}
+@keyframes build{50%{transform:translateY(-13px)}}@keyframes twinkle{50%{transform:scale(.65) rotate(18deg);opacity:.5}}
+@keyframes turnPage{50%{transform:scaleX(.55) rotate(4deg)}}@keyframes float{50%{transform:translateY(-10px) rotate(12deg)}}
+.habitat{width:100%;height:100%;display:block;overflow:hidden;pointer-events:none}.setting{opacity:.55}.resident,.sensor{transform-box:fill-box;transform-origin:center;transition:translate .38s ease-out,rotate .4s ease-out,opacity .3s}.resident{animation:var(--move) 7s ease-in-out infinite}.sensor{translate:var(--dx,0) var(--dy,0);rotate:var(--angle,0deg)}.eventmark{opacity:0;transition:opacity .4s;fill:currentColor}.attending .eventmark,.signal .eventmark{opacity:.92}.settled .resident,.settled .bubbles,.ambient[data-loop=off] .resident,.ambient[data-loop=off] .bubbles{animation-play-state:paused}.ambient[data-loop=off] .resident{animation:none}.ambient[data-react=off] .sensor{translate:none;rotate:none}.attending [data-behavior=sample] .resident{animation-play-state:paused}.attending [data-behavior=depth] .resident{translate:0 var(--dy,0)}.attending [data-behavior=lean] .resident,.attending [data-behavior=bend] .resident{rotate:var(--angle,0deg)}.attending [data-behavior=look] .resident{animation:none;rotate:4deg}.signal [data-cue=footprints] .resident{animation:ledge .65s ease-out both}.signal [data-cue=cargo] .eventmark{animation:lower .75s ease-out}.signal [data-cue=return] .eventmark{animation:roundtrip 1.3s ease-in-out}.attending [data-cue=request] .eventmark,.attending [data-cue=packet] .eventmark,.attending [data-cue=beam] .eventmark{stroke-dasharray:6 3;animation:trace 1.6s linear 1}.ambient[data-move=balance] .resident{transform-origin:center bottom}.habitat .resident{animation-duration:8s}.ambient[data-move=fall] .resident{animation-name:leafdrop}.ambient[data-move=drift] .resident{animation-name:cloudpass}
+@keyframes ledge{50%{transform:translate(17px,-8px)}to{transform:translate(28px,-3px)}}@keyframes lower{from{transform:translate(-40px,-24px)}}@keyframes roundtrip{0%,100%{transform:translateX(-48px)}50%{transform:translateX(45px)}}@keyframes trace{from{stroke-dashoffset:38}to{stroke-dashoffset:0}}@keyframes leafdrop{0%{opacity:0;transform:translate(-25px,-20px) rotate(-15deg)}22%,85%{opacity:.95}100%{opacity:0;transform:translate(32px,37px) rotate(65deg)}}@keyframes cloudpass{from{transform:translateX(-95px)}to{transform:translateX(120px)}}
+@media(prefers-reduced-motion:reduce){.ambient *{animation:none!important;transition:none!important;translate:none!important;rotate:none!important}}.still .ambient *{animation:none!important;transition:none!important;translate:none!important;rotate:none!important}
+#subject-picker{max-width:min(32vw,280px);margin-left:auto}header input#search{min-width:90px;width:clamp(100px,18vw,240px)}.lesson-stop{display:grid;grid-template-columns:2rem 1fr auto;align-items:center;gap:.6rem;padding:.5rem 0;border-bottom:1px solid var(--line)}.lesson-stop button{text-align:left}.lesson-nav{margin-top:18px}#curtain{display:none;position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden}#curtain.playing{display:flex;animation:curtain-life 2.45s both}#curtain i{flex:1;background:repeating-linear-gradient(90deg,#380e1d 0%,#7e2940 5%,#ae5260 8%,#632039 13%,#380e1d 17%);border-bottom:4px solid #c59961;animation:curtain-left 2.45s ease-in-out both}#curtain i+i{animation-name:curtain-right}@keyframes curtain-left{0%,100%{transform:translateX(-101%)}30%,55%{transform:none}}@keyframes curtain-right{0%,100%{transform:translateX(101%)}30%,55%{transform:none}}@keyframes curtain-life{0%,99%{visibility:visible}100%{visibility:hidden}}@media(prefers-reduced-motion:reduce){#curtain.playing{display:none}}body.still #curtain{display:none}
+.platform-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.platform-grid button{padding:22px 12px}#platform-frame{height:65vh;margin:14px 0;background:var(--panel);border:1px solid var(--line)}#lookup-results{margin-top:14px}
+#atmosphere{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3;color:var(--ink);opacity:.15;mask-image:linear-gradient(110deg,#000 0%,#0009 23%,#0005 48%,#0009 73%,#000 100%)}#atmosphere svg{position:absolute;height:auto;animation:canopy var(--period) linear infinite;will-change:transform}#atmosphere[data-flow=across] svg{animation-name:current}#atmosphere[data-flow=rise] svg{animation-name:thermal}#atmosphere[data-flow=wheel] svg{animation-name:tumble}#atmosphere[data-flow=glint] svg{animation-name:glimmer}#atmosphere.quiet svg{animation-play-state:paused;will-change:auto}
+@keyframes canopy{0%{transform:translate3d(-4vw,-115vh,0) rotate(var(--tilt))}50%{transform:translate3d(5vw,-7vh,0) rotate(90deg)}100%{transform:translate3d(-2vw,105vh,0) rotate(205deg)}}
+@keyframes current{from{transform:translate3d(-110vw,1vh,0)}50%{transform:translate3d(0,-3vh,0)}to{transform:translate3d(110vw,1vh,0)}}
+@keyframes thermal{from{transform:translate3d(-2vw,105vh,0) scale(.7)}to{transform:translate3d(5vw,-105vh,0) scale(1.3)}}
+@keyframes tumble{50%{transform:translate3d(4vw,-8vh,0) rotate(180deg)}to{transform:rotate(360deg)}}
+@keyframes glimmer{0%,100%{opacity:.2;transform:scale(.65)}50%{opacity:1;transform:scale(1.1) rotate(12deg)}}
+#curtain{--fabric:color-mix(in srgb,var(--ink) 52%,#11131a)}#curtain i{background:radial-gradient(ellipse at 50% -35%,#ffffff34 0%,transparent 66%),repeating-linear-gradient(87deg,var(--fabric) 0%,color-mix(in srgb,var(--fabric) 76%,black) 6%,color-mix(in srgb,var(--fabric) 72%,white) 10%,var(--fabric) 16%);border:0;box-shadow:inset -6px 0 13px #0003}#curtain i+i{box-shadow:inset 6px 0 13px #0003;background-position:right}#curtain.playing{pointer-events:auto}
+body.viewer aside,body.viewer main>header,body.viewer #atmosphere,body.viewer article>h1{display:none}body.viewer{overflow:hidden}body.viewer main{width:100vw;margin:0}body.viewer article{height:100dvh;padding:0;display:flex;flex-direction:column;animation:none}body.viewer article>.row{flex:0 0 auto;min-height:44px;padding:5px 10px;background:var(--rail);flex-wrap:wrap}body.viewer article>.row button{font-size:13px;padding:6px 9px}body.viewer #web,body.viewer #platform-frame{flex:1;min-height:0;height:auto;margin:0;border-radius:0;overflow:auto}body.viewer #web{padding:12px}.difficulty{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 8px;white-space:nowrap}.problem{gap:8px}.problem .check{flex:1}.solve-progress{display:flex;align-items:center;gap:10px}.solve-progress progress{max-width:200px}
+@media(prefers-reduced-motion:reduce){#atmosphere svg{animation:none!important;will-change:auto}}
+#curtain i{transform-origin:0% 0%;animation-name:part-fabric}#curtain i+i{transform-origin:100% 0%;animation-name:part-fabric-right}@keyframes part-fabric{0%,100%{transform:translateX(-102%) skewY(-5deg) scaleX(.82)}30%,55%{transform:none}}@keyframes part-fabric-right{0%,100%{transform:translateX(102%) skewY(5deg) scaleX(.82)}30%,55%{transform:none}}
+#solution-host pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}.reason{white-space:pre-line}#solution-input,#attempt,#course textarea{height:8rem}
+
+/* Travel one viewport per cycle. Spacing and phase stay stable on resize. */
+#atmosphere{--scale:1;opacity:.25;mask-image:linear-gradient(105deg,black,#0008 24%,#0004 48%,#0008 75%,black)}
+#atmosphere[data-size=compact]{--scale:.65}#atmosphere[data-size=panoramic]{--scale:1.55}
+#atmosphere svg{width:clamp(38px,calc(var(--motif)*var(--scale)),180px)}
+#atmosphere[data-flow=fall] svg{top:-190px!important;animation-name:through-canopy}
+#atmosphere[data-flow=across] svg{left:-190px!important;animation-name:across-room}
+#atmosphere[data-flow=rise] svg{top:100%!important;animation-name:rising-steam}
+@keyframes through-canopy{0%{transform:translate3d(-2vw,0,0) rotate(var(--tilt))}50%{transform:translate3d(2vw,calc(50vh + 95px),0) rotate(80deg)}100%{transform:translate3d(-2vw,calc(100vh + 190px),0) rotate(180deg)}}
+@keyframes across-room{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(100vw + 190px),1vh,0)}}
+@keyframes rising-steam{from{transform:translate3d(0,0,0)}to{transform:translate3d(4vw,calc(-100vh - 190px),0)}}
+.scene-suspended #atmosphere svg,.scene-suspended .resident{animation-play-state:paused}
+#atmosphere.quiet svg,.still #atmosphere svg{top:revert-layer;animation:none;will-change:auto}
+#atmosphere.quiet[data-flow] svg,.still #atmosphere[data-flow] svg{top:var(--rest-y)!important;left:var(--rest-x)!important}
+@media(prefers-reduced-motion:reduce){#atmosphere[data-flow] svg{top:var(--rest-y)!important;left:var(--rest-x)!important;animation:none}}
+.stage{height:clamp(85px,13vh,136px)}.habitat{overflow:visible}
+
+#atmosphere[data-density="sparse"] svg:nth-child(n+5),
+#atmosphere[data-density="balanced"] svg:nth-child(n+9) { display: none; }
+#solution-host .reason { white-space: pre-line; line-height: 1.6; }

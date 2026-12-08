@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+*.log
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.pem
+*.sqlite*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,442 @@
+{
+  "Arrays": {
+    "Binary search · rotated halves": {
+      "points": [
+        "A rotation leaves at least one half ordered when endpoints reveal a strict inequality. Duplicates can force a one-step shrink."
+      ],
+      "questions": [
+        "Trace [1,0,1,1,1]. Why can equality destroy a logarithmic guarantee?"
+      ]
+    },
+    "Binary search · peaks and discrete slopes": {
+      "points": [
+        "Compare a midpoint with a neighbor to infer which side contains a peak. A matrix peak can be found by examining the largest entry in a chosen column."
+      ],
+      "questions": [
+        "Why does finding a peak require a different success condition from finding a target?"
+      ]
+    },
+    "Binary search · rank by counting": {
+      "points": [
+        "Search for the smallest candidate value whose rank reaches k. For integer-valued domains this returns the k-th value even with duplicates. Fraction ranks need careful precision or exact comparisons."
+      ],
+      "questions": [
+        "How would two pointers count sorted pairs whose difference is at most D?"
+      ]
+    },
+    "Binary search · minimum time or rate": {
+      "points": [
+        "A candidate time or rate is feasible if the cumulative work reaches the requirement. Widen intermediate integer arithmetic before multiplication or addition."
+      ],
+      "questions": [
+        "How do rounding rules differ when measuring whole trips versus train departure intervals?"
+      ]
+    },
+    "Binary search · maximize a guaranteed minimum": {
+      "points": [
+        "Binary-search the largest feasible lower bound. Choose the upper midpoint when a successful test retains the midpoint as the lower endpoint."
+      ],
+      "questions": [
+        "What goes wrong with the lower midpoint when exactly two candidates remain?"
+      ]
+    },
+    "Binary search · first failing version or missing rank": {
+      "points": [
+        "Map a query to a side of the answer. For missing positive integers, index i has a[i] − i − 1 missing predecessors. For paired values, use index parity."
+      ],
+      "questions": [
+        "Which monotone signal lets you find the first unpaired item in logarithmic time?"
+      ]
+    },
+    "Binary search · matrix order": {
+      "points": [
+        "Use flattened indices only if entire rows form one sorted sequence. For independently sorted rows and columns, search each row or exploit the staircase frontier."
+      ],
+      "questions": [
+        "Why would flattening a row-and-column sorted matrix sometimes produce an unsorted sequence?"
+      ]
+    },
+    "Binary search · split work into groups": {
+      "points": [
+        "Test whether a workload fits under a proposed maximum. Contiguous grouping permits greedy feasibility; unrestricted worker assignment may require backtracking."
+      ],
+      "questions": [
+        "Why does the greedy contiguous test stop being sufficient when a worker can receive arbitrary jobs?"
+      ]
+    },
+    "Sorted prefix sums · upper bounds": {
+      "points": [
+        "Precompute cumulative counts or costs. Convert each query to a boundary lookup and account for duplicates with a strict or non-strict comparison."
+      ],
+      "questions": [
+        "How does upper bound differ from lower bound when a query equals several prefix costs?"
+      ]
+    },
+    "Binary search · paired partitions and medians": {
+      "points": [
+        "Split a search into complementary partitions. For two sorted inputs, a median partition has balanced sizes and both cross-boundary inequalities. For balanced subset sums, binary-search complementary half sums."
+      ],
+      "questions": [
+        "How do sentinel endpoints simplify a median partition that leaves one side empty?"
+      ]
+    },
+    "Hash indexing · complements and membership": {
+      "points": [
+        "A map retains enough information about the prefix to answer a complement or frequency query in expected constant time."
+      ],
+      "questions": [
+        "When does a set lose the index information needed by the answer?"
+      ]
+    },
+    "Boundary marking · in-place frequency": {
+      "points": [
+        "Use bounded positive values as slot identifiers. Encode presence without losing the original magnitude needed for the next step."
+      ],
+      "questions": [
+        "What input-domain promise justifies using a sign bit as temporary storage?"
+      ]
+    },
+    "Sweep line · interval overlap counts": {
+      "points": [
+        "Sort events and update an active count. Decide whether an interval ending at t still overlaps one starting at t before ordering equal timestamps."
+      ],
+      "questions": [
+        "Why do pickup and drop-off events at the same position need a precise convention?"
+      ]
+    }
+  },
+  "Strings": {
+    "Center expansion and palindrome radii": {
+      "points": [
+        "An odd palindrome has a character center and an even one a gap center. Reuse radii when repeated expansions become the bottleneck."
+      ],
+      "questions": [
+        "Why are there 2n−1 possible nonempty centers?"
+      ]
+    },
+    "Rolling hash · repeated substrings": {
+      "points": [
+        "Update a window fingerprint when a symbol enters and exits. A collision policy matters when returning an exact duplicate."
+      ],
+      "questions": [
+        "How would you confirm two matching fingerprints represent equal substrings?"
+      ]
+    },
+    "Stack normalization of nested syntax": {
+      "points": [
+        "Save the outer context on entry to a nested expression. Close one scope at a time and merge its result into the parent."
+      ],
+      "questions": [
+        "Which state belongs to each scope in a nested repetition such as 2[a3[b]]?"
+      ]
+    },
+    "Character signatures and frequency classes": {
+      "points": [
+        "Canonical frequency signatures discard position while retaining multiplicity. Some problems also constrain the set of characters that may be renamed."
+      ],
+      "questions": [
+        "Why is a set of letters insufficient as an anagram key?"
+      ]
+    }
+  },
+  "Linked lists": {
+    "Two-speed pointers · cycle and midpoint": {
+      "points": [
+        "Fast and slow pointers measure relative position without indexing. Define which midpoint an even-length routine must return."
+      ],
+      "questions": [
+        "What starting positions return the first rather than second middle node?"
+      ]
+    },
+    "Sentinel pointer · deletion at boundaries": {
+      "points": [
+        "A dummy predecessor permits the same splice for the original head and interior runs. Keep the last accepted predecessor until the entire removal run is processed."
+      ],
+      "questions": [
+        "Where should the predecessor point after deleting three equal nodes at the head?"
+      ]
+    },
+    "Sorted list merging and merge sort": {
+      "points": [
+        "Merge by relinking existing nodes and advance only the chosen source. Splitting a list for merge sort must terminate both chains."
+      ],
+      "questions": [
+        "Why can failing to sever the midpoint link cause infinite recursion?"
+      ]
+    },
+    "Pointer identity and deep copies": {
+      "points": [
+        "Identity determines shared tails or cycles even when distinct nodes have equal values. A node-to-copy map preserves cross-links when cloning."
+      ],
+      "questions": [
+        "Why can values never safely key a map for cloning arbitrary random pointers?"
+      ]
+    }
+  },
+  "Stacks and queues": {
+    "Operator precedence and expression evaluation": {
+      "points": [
+        "Track operands and pending operations. Parentheses introduce a scope; postfix evaluation encodes precedence in token order."
+      ],
+      "questions": [
+        "When popping two operands for subtraction, which is the left operand?"
+      ]
+    },
+    "Next greater · circular and distance queries": {
+      "points": [
+        "A stack holds unresolved candidates. A later stronger value resolves all dominated candidates in one pass. Use indices when distance is part of the output."
+      ],
+      "questions": [
+        "For a circular input, why need each index only enter the stack once?"
+      ]
+    },
+    "Deque simulation and bounded buffers": {
+      "points": [
+        "Separate the logical front from physical indices. In a fixed ring, distinguish full and empty states using a size counter or one unused slot."
+      ],
+      "questions": [
+        "What does a sequence of pushes and pops look like across an index wrap?"
+      ]
+    }
+  },
+  "Trees": {
+    "Inorder order statistics in BSTs": {
+      "points": [
+        "Inorder traversal emits sorted keys. Preserve the previous key or an explicit stack to compute ranks, gaps and iterator successors."
+      ],
+      "questions": [
+        "Can an inorder iterator return the next key without traversing the whole tree?"
+      ]
+    },
+    "Rerooting · propagate context to children": {
+      "points": [
+        "Compute one root’s answer, then derive the neighboring root’s answer by changing only the contribution across their shared edge."
+      ],
+      "questions": [
+        "When rerooting distance sums across an edge, how many vertices get one unit closer?"
+      ]
+    },
+    "Level snapshots · views and widths": {
+      "points": [
+        "Consume exactly the current level before inspecting the next. Width with missing nodes requires positional indices; normalize at each level."
+      ],
+      "questions": [
+        "Why does counting queue entries underestimate width in a sparse tree?"
+      ]
+    },
+    "Subtree fingerprints and serialization": {
+      "points": [
+        "Record structure as well as keys. Null markers or interned triples distinguish equal values arranged in different shapes."
+      ],
+      "questions": [
+        "Give two different trees whose preorder values coincide without null markers."
+      ]
+    }
+  },
+  "Heaps": {
+    "Two heaps · streaming ranks and medians": {
+      "points": [
+        "Maintain ordered partitions with explicit size targets. Deleting expired entries requires bookkeeping beyond the heap roots."
+      ],
+      "questions": [
+        "What stale values can survive below a heap root, and when must they be removed?"
+      ]
+    },
+    "Heap of active intervals": {
+      "points": [
+        "Process arrivals in order. Remove expired resources or return them to an availability heap before assigning the next job."
+      ],
+      "questions": [
+        "How do equal end and start times affect resource reuse?"
+      ]
+    },
+    "Bounded top-k by frequency or score": {
+      "points": [
+        "Keep a size-k heap whose root is the weakest retained candidate. Include deterministic tie-breaking in the comparison."
+      ],
+      "questions": [
+        "How must the tie rule change when equally frequent words should appear alphabetically?"
+      ]
+    }
+  },
+  "Graphs": {
+    "Euler trails · consume each edge once": {
+      "points": [
+        "Hierholzer traversal consumes edges and appends vertices on return. Degree imbalances determine allowable start and end vertices."
+      ],
+      "questions": [
+        "Why can appending vertices at first visit strand unused edges?"
+      ]
+    },
+    "Product-state BFS · masks and resources": {
+      "points": [
+        "A visited key combines position with information that changes future legal moves. Visiting the same position with a different key set may be essential."
+      ],
+      "questions": [
+        "Why is a single visited flag per grid cell unsound when keys can unlock doors?"
+      ]
+    },
+    "Bidirectional BFS · meeting frontiers": {
+      "points": [
+        "Grow complete layers from both endpoints and search the smaller frontier when predecessor moves are known."
+      ],
+      "questions": [
+        "In a directed transformation problem, which edges may the backward frontier follow?"
+      ]
+    },
+    "Minimax paths and threshold connectivity": {
+      "points": [
+        "A path’s bottleneck can be tested with threshold reachability. Depending on the problem, use ordered edges, binary search or a modified Dijkstra relaxation."
+      ],
+      "questions": [
+        "Why is a minimax relaxation max(cost, edge) instead of cost + edge?"
+      ]
+    }
+  },
+  "Backtracking": {
+    "Prune duplicate siblings in sorted search": {
+      "points": [
+        "Remove duplicate choices at one decision depth while retaining the same value at a deeper level when multiplicity permits it."
+      ],
+      "questions": [
+        "Why does globally skipping every repeated input value omit valid subsets?"
+      ]
+    },
+    "Grid search with reversible visitation": {
+      "points": [
+        "Mark cells only for the active recursion path when other paths may legally reuse them. Restore every mutation on return."
+      ],
+      "questions": [
+        "What breaks if a failed branch leaves a cell permanently marked?"
+      ]
+    },
+    "Partition into equal-sum buckets": {
+      "points": [
+        "Place larger items first. Buckets with equal current load are symmetric, so explore one representative when future constraints are identical."
+      ],
+      "questions": [
+        "Why can placing an item in each of three empty buckets waste two complete subtrees?"
+      ]
+    }
+  },
+  "Greedy": {
+    "Exchange arguments for endpoint choices": {
+      "points": [
+        "Exchange an optimal first selection for the greedy one, then prove that future feasible choices remain available."
+      ],
+      "questions": [
+        "Why does earliest finish maximize count but fail for weighted interval scheduling?"
+      ]
+    },
+    "Sort by two-player advantage": {
+      "points": [
+        "Express the objective as a baseline plus marginal gains. Sort by how much a changed assignment improves that baseline."
+      ],
+      "questions": [
+        "For two-city scheduling, what is the cost of switching one traveler from A to B?"
+      ]
+    },
+    "Monotone greedy digit and character removal": {
+      "points": [
+        "Remove an inferior previous choice only while the remaining budget and future availability preserve feasibility."
+      ],
+      "questions": [
+        "Why does removing duplicate letters require last-occurrence information as well as a stack?"
+      ]
+    }
+  },
+  "Dynamic programming": {
+    "State compression on adjacent rows": {
+      "points": [
+        "Encode one row using a short mask or base-k number. Precompute which row states can legally follow each predecessor."
+      ],
+      "questions": [
+        "Which constraints can you check within one mask, and which require the previous row?"
+      ]
+    },
+    "Interval splitting and final-action DP": {
+      "points": [
+        "Choose the final operation inside a fixed interval when its cost depends on boundary items. Solve shorter intervals first."
+      ],
+      "questions": [
+        "Why does choosing the last balloon create independent subproblems?"
+      ]
+    },
+    "Probability mass propagation": {
+      "points": [
+        "Define whether the state is a probability of reaching a position or a probability of eventual success. Keep terminal probabilities explicit."
+      ],
+      "questions": [
+        "What probability mass leaves the chessboard after one knight move from a corner?"
+      ]
+    },
+    "Counting bounded and unbounded combinations": {
+      "points": [
+        "Loop order controls whether permutations of choices count as different outcomes. Use a fresh layer when each item or die may be used only once per decision."
+      ],
+      "questions": [
+        "How does swapping the coin and amount loops change the meaning of the count?"
+      ]
+    },
+    "Longest increasing subsequence tails": {
+      "points": [
+        "For each achievable length retain the best possible tail. Lower versus upper bound controls strict versus nondecreasing order."
+      ],
+      "questions": [
+        "Why are the final tail values not necessarily one actual subsequence?"
+      ]
+    }
+  },
+  "Range queries": {
+    "Offline sorting and Fenwick activation": {
+      "points": [
+        "Process values or queries in a useful order so an indexed prefix count answers the remaining inequality. Compress coordinates while preserving strict boundaries."
+      ],
+      "questions": [
+        "What rank should a strict less-than query use when duplicate values exist?"
+      ]
+    },
+    "Sweep events with ordered endpoints": {
+      "points": [
+        "Sort interval endpoints or query times once. Add and remove active items using precise inclusive or exclusive endpoint rules."
+      ],
+      "questions": [
+        "If a flower blooms through time t, should its removal happen before or after a query at t?"
+      ]
+    },
+    "Prefix tables for immutable range queries": {
+      "points": [
+        "Precompute cumulative totals. Rectangle sums use inclusion-exclusion to avoid subtracting the corner twice."
+      ],
+      "questions": [
+        "Which four prefix cells produce the sum of an inclusive rectangle?"
+      ]
+    }
+  },
+  "Bit manipulation": {
+    "Clear lowest set bit and enumerate set positions": {
+      "points": [
+        "x & (x−1) clears the least significant set bit. XOR isolates positions where two values differ."
+      ],
+      "questions": [
+        "Trace the low-bit clearing loop on binary 10110000."
+      ]
+    },
+    "Bitwise trie · maximize XOR": {
+      "points": [
+        "Prefer the opposite bit at the most significant available position. For constrained queries, insert only values that satisfy the current limit."
+      ],
+      "questions": [
+        "Why can a better high bit dominate every possible lower-bit gain?"
+      ]
+    },
+    "Bitwise OR/AND frontier compression": {
+      "points": [
+        "For each right endpoint, retain only distinct bitwise aggregates of subarrays ending there. Repeated OR or AND can change each bit only once along a growing window."
+      ],
+      "questions": [
+        "Why is the number of distinct OR values per endpoint bounded by the bit width plus one?"
+      ]
+    }
+  }
+}

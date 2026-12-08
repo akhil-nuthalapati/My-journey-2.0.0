@@ -1,0 +1,172 @@
+{
+  "binary-search": {
+    "Brute force \u00b7 linear scan": {
+      "java": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      },
+      "cpp": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      }
+    },
+    "Recursive Binary Search": {
+      "java": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      },
+      "cpp": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      }
+    },
+    "Iterative Binary Search": {
+      "java": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      },
+      "cpp": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      }
+    },
+    "Upper Bound": {
+      "java": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      },
+      "cpp": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      }
+    },
+    "Lower Bound": {
+      "java": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      },
+      "cpp": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      }
+    },
+    "Built-In Function": {
+      "java": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      },
+      "cpp": {
+        "total": 163,
+        "passed": 163,
+        "sample": {
+          "nums": [
+            1
+          ],
+          "target": 1,
+          "expected": 0,
+          "actual": 0
+        },
+        "failure": null
+      }
+    }
+  }
+}

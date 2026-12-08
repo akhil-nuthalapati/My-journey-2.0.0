@@ -1,0 +1,20 @@
+.nc-filters,.model-picker,.lab-results {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.nc-filters {margin-top:1rem}
+.nc-filters label,.model-picker label {margin:0}
+.nc-group .nc-row {display:grid;grid-template-columns:minmax(0,1fr) 5rem 7rem auto;gap:.75rem;align-items:center;padding:.65rem 0;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.nc-group .nc-row[hidden],.nc-group[hidden]{display:none}
+.nc-row label {display:flex;align-items:center;gap:.65rem;margin:0;overflow-wrap:anywhere}
+.nc-row input[type=checkbox]{width:1rem;height:1rem;flex:none}
+.model-picker {margin:1rem 0;grid-template-columns:minmax(0,1fr) auto}
+.model-picker small {grid-column:1/-1}
+.model-picker select {max-width:100%}
+.lab-method {padding:.75rem 0;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.lab-results {align-items:start}
+.lab-results dl {display:grid;grid-template-columns:auto 1fr;gap:.4rem}
+.lab-results dd {margin:0;font-variant-numeric:tabular-nums}
+.workspace-guide {position:fixed;inset:auto 1.5rem 1.5rem auto;margin:0;max-width:min(26rem,85vw)}
+.workspace-guide::backdrop {background:#15221c36}
+.guide-actions {display:flex;gap:.5rem;justify-content:flex-end}
+#open-guide {margin:.4rem 0}
+@media(max-width:960px){.nc-group .nc-row{grid-template-columns:minmax(0,1fr) auto}.nc-row small{padding-left:1.65rem}.nc-filters,.lab-results{grid-template-columns:1fr}}
+.ollama-setup {grid-column:1/-1}.ollama-setup summary {cursor:pointer}.ollama-setup button[hidden]{display:none}
